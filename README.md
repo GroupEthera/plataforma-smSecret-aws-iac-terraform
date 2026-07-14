@@ -1,0 +1,1 @@
+# plataforma-smSecret-aws-iac-terraform
