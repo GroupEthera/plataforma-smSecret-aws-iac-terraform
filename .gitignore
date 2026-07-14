@@ -1,0 +1,37 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+
+# Variable and backend files
+*.tfvars
+*.tfvars.json
+backend.hcl
+*.auto.tfvars
+
+# Keep examples/templates committed
+!*.tfvars.example
+!*.auto.tfvars.example
+!*.backend.hcl.example
+!backend.hcl.example
+
+# Plans and reports
+*.tfplan
+*.tfplan.json
+plan.out
+
+# Tooling
+.pre-commit-cache/
+.tflint.d/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
